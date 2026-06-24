@@ -1,0 +1,6 @@
+{
+  "name": "Swasthya Setu AI",
+  "description": "Safety-first multilingual rural healthcare assistant powered by Gemini AI, featuring an interactive virtual doctor avatar, emergency detection engine, Indian health scheme guide, nearby hospital finder, and helpline directory with click-to-call links.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
